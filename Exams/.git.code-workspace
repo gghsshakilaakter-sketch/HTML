@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../.git"
+		},
+		{
+			"path": "../Bootstrap -0.5"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../H.W"
+		},
+		{
+			"path": "../HTML_CSS"
+		},
+		{
+			"path": "../Images"
+		},
+		{
+			"path": "../TABLE"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Exams"
+	}
+}
